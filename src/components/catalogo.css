@@ -1,0 +1,99 @@
+/* Estilos novos: imagem vazia + grelha de produtos.
+   (o resto da página de produto está no styles.css) */
+
+.imagem-vazia {
+  width: 55%;
+  max-width: 240px;
+  color: #cfd3d6;
+}
+
+.catalogo__cabecalho {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.catalogo__titulo {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.catalogo__contagem {
+  margin: 0;
+  color: #666;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cartao:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.cartao__imagem {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.cartao__imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cartao__corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 22px;
+}
+
+.cartao__marca {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+.cartao__modelo {
+  margin: 4px 0 8px;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.cartao__descricao {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.cartao__preco {
+  margin: auto 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.produto__descricao {
+  margin: 0;
+  font-size: 0.95rem;
+}

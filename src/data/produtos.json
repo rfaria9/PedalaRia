@@ -1,0 +1,268 @@
+{
+  "bicicletas": [
+    {
+      "id": "EST001",
+      "categoria": "estrada",
+      "marca": "Scott",
+      "modelo": "Foil RC Pro",
+      "descricao": "Bicicleta de estrada aerodinâmica em carbono, orientada para velocidade e competição.",
+      "preco": 7999.99,
+      "moeda": "EUR",
+      "imagem": "FoilRCPro.jpg"
+    },
+    {
+      "id": "EST002",
+      "categoria": "estrada",
+      "marca": "Colnago",
+      "modelo": "V4",
+      "descricao": "Bicicleta de estrada em carbono, polivalente e orientada para desempenho.",
+      "preco": 3799.99,
+      "moeda": "EUR",
+      "imagem": "V4.jpg"
+    },
+    {
+      "id": "EST003",
+      "categoria": "estrada",
+      "marca": "Van Rysel",
+      "modelo": "EDR AF 105",
+      "descricao": "Bicicleta de estrada em alumínio equipada com transmissão Shimano 105.",
+      "preco": 1599.0,
+      "moeda": "EUR",
+      "imagem": "EDRAF105.jpg"
+    },
+    {
+      "id": "BTT001",
+      "categoria": "btt",
+      "marca": "Scott",
+      "modelo": "Scale 970",
+      "descricao": "Bicicleta hardtail de cross-country com quadro em alumínio.",
+      "preco": 899.99,
+      "moeda": "EUR",
+      "imagem": "Scale970.jpg"
+    },
+    {
+      "id": "BTT002",
+      "categoria": "btt",
+      "marca": "Rockrider",
+      "modelo": "Race 900",
+      "descricao": "Bicicleta de cross-country orientada para competição.",
+      "preco": 2499.0,
+      "moeda": "EUR",
+      "imagem": "Race900.jpg"
+    },
+    {
+      "id": "BTT003",
+      "categoria": "btt",
+      "marca": "Scott",
+      "modelo": "Spark 970",
+      "descricao": "Bicicleta de montanha de suspensão total para trilhos e cross-country.",
+      "preco": 1498.49,
+      "moeda": "EUR",
+      "imagem": "Spark970.jpg"
+    },
+    {
+      "id": "GRV001",
+      "categoria": "gravel",
+      "marca": "Scott",
+      "modelo": "Addict Gravel 30",
+      "descricao": "Bicicleta gravel em carbono para estradões, aventura e longas distâncias.",
+      "preco": 3599.99,
+      "moeda": "EUR",
+      "imagem": "Gravel30.jpg"
+    },
+    {
+      "id": "GRV002",
+      "categoria": "gravel",
+      "marca": "Colnago",
+      "modelo": "G4-X",
+      "descricao": "Bicicleta gravel em carbono com geometria desportiva.",
+      "preco": 4299.99,
+      "moeda": "EUR",
+      "imagem": "G4-X.jpg"
+    },
+    {
+      "id": "GRV003",
+      "categoria": "gravel",
+      "marca": "Van Rysel",
+      "modelo": "GRVL AF",
+      "descricao": "Bicicleta gravel em alumínio para utilização mista em estrada e caminhos.",
+      "preco": 859.0,
+      "moeda": "EUR",
+      "imagem": "GRVLAF.jpg"
+    }
+  ],
+  "acessorios": [
+    {
+      "id": "ACE001",
+      "marca": "Garmin",
+      "modelo": "Edge 540",
+      "categoria": "GPS / Ciclocomputador",
+      "descricao": "Ciclocomputador GPS com métricas de treino e navegação.",
+      "preco": 349.99,
+      "moeda": "EUR",
+      "imagem": "Edge540.jpg"
+    },
+    {
+      "id": "ACE002",
+      "marca": "Wahoo",
+      "modelo": "ELEMNT BOLT 3",
+      "categoria": "GPS / Ciclocomputador",
+      "descricao": "Ciclocomputador GPS compacto com navegação.",
+      "preco": 279.99,
+      "moeda": "EUR",
+      "imagem": "ELEMENTBOLT3.jpg"
+    },
+    {
+      "id": "ACE003",
+      "marca": "Shimano",
+      "modelo": "PD-R550",
+      "categoria": "Pedais de encaixe",
+      "descricao": "Pedais de estrada SPD-SL.",
+      "preco": 79.99,
+      "moeda": "EUR",
+      "imagem": "PD-R550.jpg"
+    },
+    {
+      "id": "ACE004",
+      "marca": "Shimano",
+      "modelo": "PDM520",
+      "categoria": "Pedais de encaixe",
+      "descricao": "Pedais de encaixe SPD de dupla face para BTT e utilização versátil.",
+      "preco": 49.99,
+      "moeda": "EUR",
+      "imagem": "PDM520.jpg"
+    },
+    {
+      "id": "ACE005",
+      "marca": "Lezyne",
+      "modelo": "Lite Drive 1200+",
+      "categoria": "Luzes",
+      "descricao": "Luz dianteira recarregável para bicicleta.",
+      "preco": 64.99,
+      "moeda": "EUR",
+      "imagem": "LiteDrive1200.jpg"
+    },
+    {
+      "id": "ACE006",
+      "marca": "Garmin",
+      "modelo": "Varia RTL515",
+      "categoria": "Luzes",
+      "descricao": "Radar traseiro com luz integrada para aumentar a visibilidade do ciclista.",
+      "preco": 199.99,
+      "moeda": "EUR",
+      "imagem": "VariaRTL515.jpg"
+    },
+    {
+      "id": "ACE007",
+      "marca": "Topeak",
+      "modelo": "BackLoader 10L",
+      "categoria": "Bolsas",
+      "descricao": "Bolsa de selim de grande capacidade para bikepacking.",
+      "preco": 119.99,
+      "moeda": "EUR",
+      "imagem": "Backloader10L.jpg"
+    },
+    {
+      "id": "ACE008",
+      "marca": "Restrap",
+      "modelo": "Bar Bag 14L",
+      "categoria": "Bolsas",
+      "descricao": "Bolsa de guiador para viagens e bikepacking.",
+      "preco": 149.99,
+      "moeda": "EUR",
+      "imagem": "BarBag14L.jpg"
+    }
+  ],
+  "equipamentos": [
+    {
+      "id": "EQP001",
+      "marca": "Giro",
+      "modelo": "Syntax MIPS",
+      "categoria": "Capacetes",
+      "descricao": "Capacete de estrada com sistema de proteção MIPS.",
+      "preco": 119.99,
+      "moeda": "EUR",
+      "imagem": "SyntaxMIPS.jpg"
+    },
+    {
+      "id": "EQP002",
+      "marca": "Specialized",
+      "modelo": "Align II MIPS",
+      "categoria": "Capacetes",
+      "descricao": "Capacete de ciclismo com proteção MIPS.",
+      "preco": 69.99,
+      "moeda": "EUR",
+      "imagem": "AlignIIMIPS.jpg"
+    },
+    {
+      "id": "EQP003",
+      "marca": "Castelli",
+      "modelo": "Entrata V Jersey",
+      "categoria": "Roupa de ciclismo",
+      "descricao": "Jersey de ciclismo de estrada.",
+      "preco": 89.99,
+      "moeda": "EUR",
+      "imagem": "EntradaVJersey.jpg"
+    },
+    {
+      "id": "EQP004",
+      "marca": "Van Rysel",
+      "modelo": "RCR",
+      "categoria": "Roupa de ciclismo",
+      "descricao": "Jersey de ciclismo de desempenho.",
+      "preco": 99.99,
+      "moeda": "EUR",
+      "imagem": "RCR.jpg"
+    },
+    {
+      "id": "EQP005",
+      "marca": "Shimano",
+      "modelo": "RC5 (SH-RC502)",
+      "categoria": "Calçado de ciclismo",
+      "descricao": "Sapatos de estrada com sistema de aperto BOA.",
+      "preco": 139.99,
+      "moeda": "EUR",
+      "imagem": "RC5.jpg"
+    },
+    {
+      "id": "EQP006",
+      "marca": "Fizik",
+      "modelo": "Terra Atlas",
+      "categoria": "Calçado de ciclismo",
+      "descricao": "Sapatos versáteis para gravel e BTT.",
+      "preco": 149.99,
+      "moeda": "EUR",
+      "imagem": "TerraAtlas.jpg"
+    },
+    {
+      "id": "EQP007",
+      "marca": "Oakley",
+      "modelo": "Sutro Lite",
+      "categoria": "Óculos",
+      "descricao": "Óculos desportivos com lente ampla.",
+      "preco": 169.99,
+      "moeda": "EUR",
+      "imagem": "SutroLite.jpg"
+    },
+    {
+      "id": "EQP008",
+      "marca": "100%",
+      "modelo": "S3",
+      "categoria": "Óculos",
+      "descricao": "Óculos desportivos para ciclismo.",
+      "preco": 159.99,
+      "moeda": "EUR",
+      "imagem": "S3.jpg"
+    },
+    {
+      "id": "EQP009",
+      "marca": "Lumos",
+      "modelo": "Ultra",
+      "categoria": "Capacetes",
+      "descricao": "Capacete inteligente com iluminação LED integrada e indicadores de mudança de direção.",
+      "preco": 119.70,
+      "moeda": "EUR",
+      "imagem": "Ultra.jpg"
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+/* ==========================================================
+   PedalaRia - estilos
+   Secções: Base | Navbar | Menu a descer | Hero | Sobre | Responsivo
+   ========================================================== */
+
+:root {
+  --cor-texto: #111;
+  --cor-fundo: #fff;
+  --cor-destaque: #0b7a8c;
+  --raio: 10px;
+  --fonte: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --navbar-altura: 64px;
+  --navbar-margem: 24px;
+  --navbar-padding: 48px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte);
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: var(--navbar-margem);
+  left: var(--navbar-margem);
+  right: var(--navbar-margem);
+  z-index: 100;
+  height: var(--navbar-altura);
+  padding: 0 var(--navbar-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #fff;
+  border-radius: var(--raio);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: -0.5px;
+  font-style: italic;
+  color: var(--cor-texto);
+}
+
+.navbar__menu {
+  flex: 1;
+  height: 100%;
+}
+
+.navbar__menu > ul {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 34px;
+}
+
+.navbar__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.navbar__link {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.navbar__item:hover .navbar__link,
+.navbar__item:focus-within .navbar__link {
+  border-color: var(--cor-texto);
+}
+
+.navbar__search {
+  background: none;
+  border: 0;
+  padding: 6px;
+  color: var(--cor-texto);
+  display: grid;
+  place-items: center;
+}
+
+/* Hambúrguer (só em ecrãs pequenos) */
+.navbar__toggle {
+  display: none;
+}
+
+.navbar__burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.navbar__burger span {
+  width: 24px;
+  height: 2px;
+  background: var(--cor-texto);
+}
+
+/* ================= MENU A DESCER ================= */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, 8px);
+  min-width: 190px;
+  padding-top: 8px; /* "ponte" para o rato não perder o menu */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+.navbar__item:hover .dropdown,
+.navbar__item:focus-within .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.dropdown__panel {
+  padding: 8px;
+  background: #fff;
+  border-radius: var(--raio);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown__panel a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.dropdown__panel a:hover,
+.dropdown__panel a:focus-visible {
+  background: #eef6f8;
+  color: var(--cor-destaque);
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  /* esquerda = margem da navbar + padding da navbar (alinha com o logótipo) */
+  padding:
+    calc(var(--navbar-altura) + var(--navbar-margem) + 40px)
+    8vw
+    170px
+    calc(var(--navbar-margem) + var(--navbar-padding));
+  color: #fff;
+  /* Fundo provisório. Para usar uma foto, troca por:
+     background: url("/hero.jpg") center / cover; */
+  background:
+    radial-gradient(ellipse at 80% 90%, rgba(255, 255, 255, 0.55), transparent 55%),
+    radial-gradient(ellipse at 20% 20%, rgba(255, 255, 255, 0.25), transparent 50%),
+    linear-gradient(135deg, #0b7a8c 0%, #4fa7b5 45%, #b9dde3 100%);
+}
+
+.hero__content {
+  width: 100%;
+  max-width: 1100px;
+}
+
+.hero__title {
+  margin: 0;
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.15);
+}
+
+.hero__subtitle {
+  margin: 18px 0 0;
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
+  font-weight: 600;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn--light {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  color: var(--cor-texto);
+}
+
+.btn--light:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  transform: translateX(-50%) translateY(-2px);
+}
+
+.hero__controls {
+  position: absolute;
+  left: 26px;
+  bottom: 26px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(70, 80, 90, 0.7);
+  border-radius: 6px;
+  backdrop-filter: blur(4px);
+}
+
+.hero__play {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+
+.hero__dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.hero__dot--active {
+  background: #fff;
+}
+
+/* ================= SOBRE ================= */
+.about {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 90px 24px 110px;
+}
+
+.about__title {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
+
+.about__line {
+  width: 26px;
+  margin: 24px 0 26px;
+  border: 0;
+  border-top: 2px solid var(--cor-texto);
+}
+
+.about__text {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 980px) {
+  :root {
+    --navbar-margem: 12px;
+    --navbar-padding: 20px;
+  }
+
+  .navbar__burger {
+    display: flex;
+    order: 3;
+  }
+
+  .navbar__search {
+    margin-left: auto;
+    order: 2;
+  }
+
+  .navbar__menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    height: auto;
+    display: none;
+    padding: 12px 20px;
+    background: #fff;
+    border-radius: var(--raio);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .navbar__menu > ul {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .navbar__item {
+    display: block;
+  }
+
+  .navbar__link {
+    display: block;
+    padding: 10px 0 4px;
+    border-bottom: 0;
+  }
+
+  /* No telemóvel as opções aparecem sempre por baixo de cada título */
+  .dropdown {
+    position: static;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    min-width: 0;
+    padding-top: 0;
+  }
+
+  .navbar__item:hover .dropdown,
+  .navbar__item:focus-within .dropdown {
+    transform: none;
+  }
+
+  .dropdown__panel {
+    padding: 0 0 6px 12px;
+    box-shadow: none;
+    background: none;
+  }
+
+  .dropdown__panel a {
+    padding: 6px 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #555;
+  }
+
+  .navbar__toggle:checked ~ .navbar__menu {
+    display: block;
+  }
+
+  .hero {
+    padding-right: 24px;
+  }
+
+  .hero__controls {
+    bottom: 96px;
+  }
+}
+
+/* ================= PÁGINAS DE OPÇÕES ================= */
+.pagina {
+  max-width: 960px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: calc(var(--navbar-altura) + var(--navbar-margem) + 70px) 24px 90px;
+}
+
+.pagina__categoria {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+.pagina__titulo {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.pagina__linha {
+  width: 26px;
+  margin: 24px 0 26px;
+  border: 0;
+  border-top: 2px solid var(--cor-texto);
+}
+
+.pagina__texto {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* ================= PÁGINAS DE OPÇÕES (sem router) ================= */
+.hero--compacto {
+  min-height: 60vh;
+  padding-bottom: 130px;
+}
+
+.conteudo {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 90px 24px 110px;
+}
+
+/* ================= PÁGINA DE PRODUTO ================= */
+.produto {
+  min-height: 100vh;
+  padding:
+    calc(var(--navbar-altura) + var(--navbar-margem) + 20px)
+    var(--navbar-margem)
+    60px;
+  background: #f5f5f5;
+}
+
+.produto__migalhas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.produto__migalhas a:hover {
+  text-decoration: underline;
+}
+
+.produto__carregar {
+  padding: 80px 0;
+  text-align: center;
+  color: #666;
+}
+
+.produto__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ---- Galeria ---- */
+.galeria {
+  position: relative;
+  min-height: 560px;
+}
+
+.galeria__imagem {
+  height: min(70vh, 720px);
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+}
+
+.galeria__imagem img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.galeria__vazio {
+  width: 70%;
+  color: #cfd3d6;
+}
+
+.galeria__ampliar,
+.galeria__paginas {
+  position: absolute;
+  bottom: 0;
+  background: #fff;
+  border: 0;
+}
+
+.galeria__ampliar {
+  left: 0;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  color: var(--cor-texto);
+}
+
+.galeria__paginas {
+  right: 0;
+  height: 60px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 600;
+}
+
+.galeria__paginas button {
+  border: 0;
+  background: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 4px 8px;
+  color: var(--cor-texto);
+}
+
+.galeria__paginas button:disabled {
+  color: #bbb;
+  cursor: default;
+}
+
+.galeria--ampliada {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  padding: 24px;
+  background: #f5f5f5;
+}
+
+.galeria--ampliada .galeria__imagem {
+  height: calc(100vh - 120px);
+}
+
+.galeria--ampliada .galeria__ampliar,
+.galeria--ampliada .galeria__paginas {
+  bottom: 24px;
+}
+
+.galeria--ampliada .galeria__ampliar {
+  left: 24px;
+}
+
+.galeria--ampliada .galeria__paginas {
+  right: 24px;
+}
+
+/* ---- Painel de informação ---- */
+.produto__info {
+  background: #fff;
+  padding: 8px 30px 20px;
+}
+
+.produto__bloco {
+  padding: 22px 0;
+  border-bottom: 1px solid #e3e3e3;
+}
+
+.produto__bloco:last-child {
+  border-bottom: 0;
+}
+
+.produto__nome {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.produto__preco {
+  margin: 8px 0 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.produto__subtitulo {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.produto__bloco > .produto__subtitulo:last-child {
+  margin-bottom: 0;
+}
+
+.produto__lista li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.tamanhos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px 12px;
+}
+
+.tamanhos__botao {
+  height: 44px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  font-weight: 600;
+  transition: border-color 0.15s;
+}
+
+.tamanhos__botao:hover {
+  border-color: var(--cor-texto);
+}
+
+.tamanhos__botao--ativo {
+  background: #d9d9d9;
+  border-color: #d9d9d9;
+}
+
+.produto__tabela {
+  display: inline-block;
+  margin-top: 16px;
+  text-decoration: underline;
+}
+
+.produto__loja {
+  display: block;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: border-color 0.15s;
+}
+
+.produto__loja:hover {
+  border-color: var(--cor-texto);
+}
+
+.produto__loja strong,
+.produto__loja span {
+  display: block;
+}
+
+.produto__loja span {
+  margin-top: 10px;
+}
+
+.produto__codigo {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (max-width: 980px) {
+  .produto__layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .galeria {
+    min-height: 0;
+    padding-bottom: 76px;
+  }
+
+  .galeria__imagem {
+    height: 300px;
+    min-height: 0;
+  }
+
+  .produto__info {
+    padding: 4px 20px 16px;
+  }
+}
