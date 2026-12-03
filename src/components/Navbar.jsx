@@ -4,6 +4,7 @@ import { buscarBicicletas } from '../services/buscarBicicleta'
 import { agruparPorCategoria, etiquetaCategoria } from '../services/categorias'
 import { useAuth } from '../context/AuthContext.jsx'
 import './navbar.css'
+import logo from '../assets/logo.jpg'
 
 // Menu principal. Para mudar nomes, opções ou endereços, edita esta lista.
 // "to" é o endereço da página (igual ao path da Route no main.jsx).
@@ -75,7 +76,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <Link to="/" className="navbar__logo" aria-label="PedalaRia - página inicial" onClick={fecharMenu}>
-        <img src="fotos/logo.jpg" alt="PedalaRia" style={{ height: '60px', width: 'auto', display: 'block' }} />
+        <img src={logo} alt="PedalaRia" style={{ height: '60px', width: 'auto', display: 'block' }} />
       </Link>
 
       <input type="checkbox" id="menu-toggle" className="navbar__toggle" />

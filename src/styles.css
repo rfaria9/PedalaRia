@@ -196,9 +196,10 @@ button {
     170px
     calc(var(--navbar-margem) + var(--navbar-padding));
   color: #fff;
-  /* Fundo provisório. Para usar uma foto, troca por:
-     background: url("/hero.jpg") center / cover; */
-  background: url("fotos/montra.jpg") center / cover;
+  background:
+  linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+  url("/montra.jpg") center / cover no-repeat,
+  linear-gradient(135deg, #0b7a8c 0%, #4fa7b5 45%, #b9dde3 100%);
 }
 
 .hero__content {
