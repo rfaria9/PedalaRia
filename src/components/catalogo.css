@@ -97,3 +97,47 @@
   margin: 0;
   font-size: 0.95rem;
 }
+
+/* Imagens grandes nunca passam do espaço da galeria / do cartão */
+.galeria {
+  min-width: 0;
+}
+
+.galeria .galeria__imagem,
+.cartao .cartao__imagem {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.galeria .galeria__imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Cartões são ligações */
+a.cartao {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Grelha por categoria */
+.grupo {
+  margin-bottom: 48px;
+}
+
+.grupo__titulo {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0 0 18px;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.grupo__titulo span {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #666;
+}

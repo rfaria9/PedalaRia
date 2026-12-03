@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { buscarProdutos, urlImagem, formatarPreco } from '../services/buscarProdutos'
+import { buscarProdutos } from '../services/buscarProdutos'
 import Navbar from './Navbar.jsx'
-import ImagemProduto from './ImagemProduto.jsx'
+import CartaoProduto from './CartaoProduto.jsx'
 import './catalogo.css'
 
 // Grelha com todos os produtos de um tipo (ex.: todos os capacetes).
@@ -12,16 +12,18 @@ import './catalogo.css'
 export default function PaginaCatalogo({ lista, categoria, grupo, titulo }) {
 
     const [produtos, setProdutos] = useState(null)
+    const [falhou, setFalhou] = useState(false)
 
     useEffect(() => {
 
         setProdutos(null)
+        setFalhou(false)
 
         buscarProdutos(lista, categoria)
             .then(resultado => setProdutos(resultado))
             .catch(erro => {
                 console.log(erro)
-                setProdutos([])
+                setFalhou(true)
             })
 
     }, [lista, categoria])
@@ -48,7 +50,13 @@ export default function PaginaCatalogo({ lista, categoria, grupo, titulo }) {
                     )}
                 </header>
 
-                {!produtos && <p className="produto__carregar">A carregar...</p>}
+                {!produtos && !falhou && <p className="produto__carregar">A carregar...</p>}
+
+                {falhou && (
+                    <p className="produto__carregar">
+                        Não foi possível carregar os dados. O json-server está ligado?
+                    </p>
+                )}
 
                 {produtos && produtos.length === 0 && (
                     <p className="produto__carregar">Não há produtos nesta categoria.</p>
@@ -57,17 +65,7 @@ export default function PaginaCatalogo({ lista, categoria, grupo, titulo }) {
                 {produtos && produtos.length > 0 && (
                     <div className="catalogo">
                         {produtos.map(p => (
-                            <article key={p.id} className="cartao">
-                                <div className="cartao__imagem">
-                                    <ImagemProduto src={urlImagem(p.imagem)} alt={`${p.marca} ${p.modelo}`} />
-                                </div>
-                                <div className="cartao__corpo">
-                                    <p className="cartao__marca">{p.marca}</p>
-                                    <h2 className="cartao__modelo">{p.modelo}</h2>
-                                    <p className="cartao__descricao">{p.descricao}</p>
-                                    <p className="cartao__preco">{formatarPreco(p.preco, p.moeda)}</p>
-                                </div>
-                            </article>
+                            <CartaoProduto key={p.id} produto={p} para={`/produto/${p.id}`} />
                         ))}
                     </div>
                 )}

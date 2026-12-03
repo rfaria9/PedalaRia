@@ -2,7 +2,7 @@ import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
 
-function MainPage() {
+function Site() {
   return (
     <>
       <Navbar />
@@ -14,4 +14,4 @@ function MainPage() {
   )
 }
 
-export default MainPage
+export default Site

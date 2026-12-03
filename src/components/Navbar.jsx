@@ -1,34 +1,18 @@
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { buscarBicicletas } from '../services/buscarBicicleta'
+import { agruparPorCategoria, etiquetaCategoria } from '../services/categorias'
+import { useAuth } from '../context/AuthContext.jsx'
+import './navbar.css'
 
 // Menu principal. Para mudar nomes, opções ou endereços, edita esta lista.
-// "to" é o endereço da página (igual ao path da Route no main.jsx). Um título sem "to" só abre o menu a descer.
+// "to" é o endereço da página (igual ao path da Route no main.jsx).
+// "mega: true" = menu grande com as bicicletas em colunas (vem do JSON).
 const menu = [
-  {
-    titulo: 'Estrada',
-    opcoes: [
-      { nome: 'Opção 1', to: '/estrada/opcao-1' },
-      { nome: 'Opção 2', to: '/estrada/opcao-2' },
-      { nome: 'Opção 3', to: '/estrada/opcao-3' },
-    ],
-  },
-  {
-    titulo: 'BTT',
-    opcoes: [
-      { nome: 'Opção 1', to: '/btt/opcao-1' },
-      { nome: 'Opção 2', to: '/btt/opcao-2' },
-      { nome: 'Opção 3', to: '/btt/opcao-3' },
-    ],
-  },
-  {
-    titulo: 'Gravel',
-    opcoes: [
-      { nome: 'Opção 1', to: '/gravel/opcao-1' },
-      { nome: 'Opção 2', to: '/gravel/opcao-2' },
-      { nome: 'Opção 3', to: '/gravel/opcao-3' },
-    ],
-  },
+  { titulo: 'Bicicletas', to: '/bicicletas', mega: true },
   {
     titulo: 'Acessórios',
+    to: '/acessorios',
     opcoes: [
       { nome: 'Gps e Conta-kms', to: '/acessorios/gps-e-conta-kms' },
       { nome: 'Pedais', to: '/acessorios/pedais' },
@@ -38,6 +22,7 @@ const menu = [
   },
   {
     titulo: 'Equipamento',
+    to: '/equipamento',
     opcoes: [
       { nome: 'Capacetes', to: '/equipamento/capacetes' },
       { nome: 'Sapatos', to: '/equipamento/sapatos' },
@@ -52,8 +37,22 @@ const menu = [
       { nome: 'Marcações', to: '/oficina/marcacoes' },
     ],
   },
-  { titulo: 'Contactos', to: '/contactos', opcoes: [] },
+  { titulo: 'Contactos', to: '/contactos' },
 ]
+
+// As bicicletas só são pedidas uma vez, mesmo que a navbar apareça em várias páginas
+let pedidoBicicletas = null
+
+function carregarBicicletas() {
+  if (!pedidoBicicletas) {
+    pedidoBicicletas = buscarBicicletas().catch(erro => {
+      console.log(erro)
+      pedidoBicicletas = null
+      return []
+    })
+  }
+  return pedidoBicicletas
+}
 
 // Fecha o menu do telemóvel depois de clicar num link
 function fecharMenu() {
@@ -62,15 +61,21 @@ function fecharMenu() {
 }
 
 function Navbar() {
+
+  const { cliente, abrirModal, sair } = useAuth()
+  const [bicicletas, setBicicletas] = useState([])
+
+  useEffect(() => {
+    carregarBicicletas().then(lista => setBicicletas(lista))
+  }, [])
+
+  // [{ categoria: 'estrada', itens: [bicicletas...] }, ...]
+  const colunas = agruparPorCategoria(bicicletas)
+
   return (
     <header className="navbar">
       <Link to="/" className="navbar__logo" aria-label="PedalaRia - página inicial" onClick={fecharMenu}>
-        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
-          <circle cx="6" cy="16" r="4" fill="none" stroke="currentColor" strokeWidth="2" />
-          <circle cx="18" cy="16" r="4" fill="none" stroke="currentColor" strokeWidth="2" />
-          <path d="M6 16l4-8h5l3 8M10 8l3 8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-        <span>PedalaRia</span>
+        <img src="fotos/logo.jpg" alt="PedalaRia" style={{ height: '60px', width: 'auto', display: 'block' }} />
       </Link>
 
       <input type="checkbox" id="menu-toggle" className="navbar__toggle" />
@@ -94,7 +99,30 @@ function Navbar() {
                 </span>
               )}
 
-              {item.opcoes.length > 0 && (
+              {/* Menu grande: uma coluna por categoria de bicicleta */}
+              {item.mega && colunas.length > 0 && (
+                <div className="dropdown dropdown--mega">
+                  <div className="mega">
+                    {colunas.map((coluna) => (
+                      <div key={coluna.categoria} className="mega__coluna">
+                        <p className="mega__titulo">{etiquetaCategoria(coluna.categoria)}</p>
+                        <ul>
+                          {coluna.itens.map((bicicleta) => (
+                            <li key={bicicleta.id}>
+                              <Link to={`/bicicletas/${bicicleta.id}`} onClick={fecharMenu}>
+                                {bicicleta.marca} {bicicleta.modelo}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Menus simples */}
+              {item.opcoes?.length > 0 && (
                 <div className="dropdown">
                   <ul className="dropdown__panel">
                     {item.opcoes.map((opcao) => (
@@ -112,12 +140,19 @@ function Navbar() {
         </ul>
       </nav>
 
-      <button className="navbar__search" aria-label="Pesquisar">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-          <path d="M15.5 15.5L21 21" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-        </svg>
-      </button>
+      <div className="navbar__auth">
+        {cliente ? (
+          <>
+            <span className="navbar__ola">Olá, {cliente.nome.split(' ')[0]}</span>
+            <button className="link-registar" onClick={sair}>Sair</button>
+          </>
+        ) : (
+          <>
+            <button className="btn-entrar" onClick={() => abrirModal('entrar')}>Entrar</button>
+            <button className="link-registar" onClick={() => abrirModal('registar')}>Registar</button>
+          </>
+        )}
+      </div>
     </header>
   )
 }

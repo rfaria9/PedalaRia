@@ -198,10 +198,7 @@ button {
   color: #fff;
   /* Fundo provisório. Para usar uma foto, troca por:
      background: url("/hero.jpg") center / cover; */
-  background:
-    radial-gradient(ellipse at 80% 90%, rgba(255, 255, 255, 0.55), transparent 55%),
-    radial-gradient(ellipse at 20% 20%, rgba(255, 255, 255, 0.25), transparent 50%),
-    linear-gradient(135deg, #0b7a8c 0%, #4fa7b5 45%, #b9dde3 100%);
+  background: url("fotos/montra.jpg") center / cover;
 }
 
 .hero__content {

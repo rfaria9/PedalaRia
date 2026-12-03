@@ -1,0 +1,127 @@
+/* Menu grande de Bicicletas + botões Entrar / Registar */
+
+.navbar .dropdown--mega {
+  min-width: 720px;
+}
+
+.mega {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px 28px;
+  padding: 22px 26px;
+  background: #fff;
+  border-radius: var(--raio);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mega__titulo {
+  margin: 0 0 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+.mega ul a {
+  display: block;
+  padding: 7px 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.mega ul a:hover,
+.mega ul a:focus-visible {
+  color: var(--cor-destaque);
+}
+
+/* Entrar / Registar */
+.navbar__auth {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.btn-entrar {
+  padding: 9px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cor-texto);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.btn-entrar:hover {
+  background: #333;
+}
+
+.link-registar {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--cor-texto);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.navbar__ola {
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 980px) {
+  .navbar .dropdown--mega {
+    min-width: 0;
+  }
+
+  .mega {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 0 0 6px 12px;
+    background: none;
+    box-shadow: none;
+  }
+
+  .mega__titulo {
+    margin: 8px 0 2px;
+  }
+
+  .mega ul a {
+    padding: 6px 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #555;
+  }
+
+  .navbar__auth {
+    margin-left: auto;
+    order: 2;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    gap: 8px;
+  }
+
+  .navbar__logo span,
+  .navbar__ola {
+    display: none;
+  }
+
+  .btn-entrar {
+    padding: 8px 14px;
+  }
+
+  .navbar__logo img {
+  display: block;
+  height: 36px;
+  width: auto;
+  }
+}

@@ -1,7 +1,6 @@
 import Navbar from './Navbar.jsx'
 
-// Estrutura comum a todas as páginas de opções.
-// Quando ligares as rotas, podes tirar o <Navbar /> daqui e pô-lo num Layout.
+// Estrutura comum às páginas de opções ainda em construção.
 function PaginaBase({ categoria, titulo }) {
   return (
     <>

@@ -8,7 +8,7 @@
       "descricao": "Bicicleta de estrada aerodinâmica em carbono, orientada para velocidade e competição.",
       "preco": 7999.99,
       "moeda": "EUR",
-      "imagem": "FoilRCPro.jpg"
+      "imagem": "fotos/FoilRcPro.jpg"
     },
     {
       "id": "EST002",
@@ -18,7 +18,7 @@
       "descricao": "Bicicleta de estrada em carbono, polivalente e orientada para desempenho.",
       "preco": 3799.99,
       "moeda": "EUR",
-      "imagem": "V4.jpg"
+      "imagem": "fotos/COLNAGO_V4_BIANCO_-_laterale_bagliore_oro.jpg"
     },
     {
       "id": "EST003",
@@ -26,19 +26,19 @@
       "marca": "Van Rysel",
       "modelo": "EDR AF 105",
       "descricao": "Bicicleta de estrada em alumínio equipada com transmissão Shimano 105.",
-      "preco": 1599.0,
+      "preco": 1599,
       "moeda": "EUR",
-      "imagem": "EDRAF105.jpg"
+      "imagem": "fotos/EDR-AF-105.jpg"
     },
     {
       "id": "BTT001",
       "categoria": "btt",
       "marca": "Scott",
-      "modelo": "Scale 970",
+      "modelo": "Scale 60",
       "descricao": "Bicicleta hardtail de cross-country com quadro em alumínio.",
       "preco": 899.99,
       "moeda": "EUR",
-      "imagem": "Scale970.jpg"
+      "imagem": "fotos/Scale60.jpg"
     },
     {
       "id": "BTT002",
@@ -46,9 +46,9 @@
       "marca": "Rockrider",
       "modelo": "Race 900",
       "descricao": "Bicicleta de cross-country orientada para competição.",
-      "preco": 2499.0,
+      "preco": 2499,
       "moeda": "EUR",
-      "imagem": "Race900.jpg"
+      "imagem": "fotos/RockriderRace900.jpg"
     },
     {
       "id": "BTT003",
@@ -58,7 +58,7 @@
       "descricao": "Bicicleta de montanha de suspensão total para trilhos e cross-country.",
       "preco": 1498.49,
       "moeda": "EUR",
-      "imagem": "Spark970.jpg"
+      "imagem": "fotos/BICICLETA-SCOTT-SPARK-970-BLUE.jpg"
     },
     {
       "id": "GRV001",
@@ -68,7 +68,7 @@
       "descricao": "Bicicleta gravel em carbono para estradões, aventura e longas distâncias.",
       "preco": 3599.99,
       "moeda": "EUR",
-      "imagem": "Gravel30.jpg"
+      "imagem": "fotos/AddictGravel30.jpg"
     },
     {
       "id": "GRV002",
@@ -78,7 +78,7 @@
       "descricao": "Bicicleta gravel em carbono com geometria desportiva.",
       "preco": 4299.99,
       "moeda": "EUR",
-      "imagem": "G4-X.jpg"
+      "imagem": "fotos/G4X-MTYL-colnago.jpg"
     },
     {
       "id": "GRV003",
@@ -86,9 +86,9 @@
       "marca": "Van Rysel",
       "modelo": "GRVL AF",
       "descricao": "Bicicleta gravel em alumínio para utilização mista em estrada e caminhos.",
-      "preco": 859.0,
+      "preco": 859,
       "moeda": "EUR",
-      "imagem": "GRVLAF.jpg"
+      "imagem": "fotos/VanRyselGRVLAF.jpg"
     }
   ],
   "acessorios": [
@@ -100,7 +100,7 @@
       "descricao": "Ciclocomputador GPS com métricas de treino e navegação.",
       "preco": 349.99,
       "moeda": "EUR",
-      "imagem": "Edge540.jpg"
+      "imagem": "fotos/Edge540.jpg"
     },
     {
       "id": "ACE002",
@@ -110,7 +110,7 @@
       "descricao": "Ciclocomputador GPS compacto com navegação.",
       "preco": 279.99,
       "moeda": "EUR",
-      "imagem": "ELEMENTBOLT3.jpg"
+      "imagem": "fotos/ELEMNTBOLT3.jpg"
     },
     {
       "id": "ACE003",
@@ -120,7 +120,7 @@
       "descricao": "Pedais de estrada SPD-SL.",
       "preco": 79.99,
       "moeda": "EUR",
-      "imagem": "PD-R550.jpg"
+      "imagem": "fotos/PD-R550.jpg"
     },
     {
       "id": "ACE004",
@@ -130,7 +130,7 @@
       "descricao": "Pedais de encaixe SPD de dupla face para BTT e utilização versátil.",
       "preco": 49.99,
       "moeda": "EUR",
-      "imagem": "PDM520.jpg"
+      "imagem": "fotos/PDM520.jpg"
     },
     {
       "id": "ACE005",
@@ -140,7 +140,7 @@
       "descricao": "Luz dianteira recarregável para bicicleta.",
       "preco": 64.99,
       "moeda": "EUR",
-      "imagem": "LiteDrive1200.jpg"
+      "imagem": "fotos/LiteDrive1200+.jpg"
     },
     {
       "id": "ACE006",
@@ -150,7 +150,7 @@
       "descricao": "Radar traseiro com luz integrada para aumentar a visibilidade do ciclista.",
       "preco": 199.99,
       "moeda": "EUR",
-      "imagem": "VariaRTL515.jpg"
+      "imagem": "fotos/VariaRTL515.jpg"
     },
     {
       "id": "ACE007",
@@ -160,17 +160,17 @@
       "descricao": "Bolsa de selim de grande capacidade para bikepacking.",
       "preco": 119.99,
       "moeda": "EUR",
-      "imagem": "Backloader10L.jpg"
+      "imagem": "fotos/BackLoader10L.jpg"
     },
     {
       "id": "ACE008",
-      "marca": "Restrap",
-      "modelo": "Bar Bag 14L",
+      "marca": "Rockrider",
+      "modelo": "EASY M 0,6L ",
       "categoria": "Bolsas",
-      "descricao": "Bolsa de guiador para viagens e bikepacking.",
-      "preco": 149.99,
+      "descricao": "Bolsa semirrígida de 0,6L, fácil de fixar em qualquer selim de bicicleta e com fácil acesso aos pertences.",
+      "preco": 11.95,
       "moeda": "EUR",
-      "imagem": "BarBag14L.jpg"
+      "imagem": "fotos/EASYM0,6L.jpg"
     }
   ],
   "equipamentos": [
@@ -182,7 +182,7 @@
       "descricao": "Capacete de estrada com sistema de proteção MIPS.",
       "preco": 119.99,
       "moeda": "EUR",
-      "imagem": "SyntaxMIPS.jpg"
+      "imagem": "fotos/SyntaxMIPS.jpg"
     },
     {
       "id": "EQP002",
@@ -192,7 +192,7 @@
       "descricao": "Capacete de ciclismo com proteção MIPS.",
       "preco": 69.99,
       "moeda": "EUR",
-      "imagem": "AlignIIMIPS.jpg"
+      "imagem": "fotos/AlignIIMIPS.jpg"
     },
     {
       "id": "EQP003",
@@ -202,17 +202,17 @@
       "descricao": "Jersey de ciclismo de estrada.",
       "preco": 89.99,
       "moeda": "EUR",
-      "imagem": "EntradaVJersey.jpg"
+      "imagem": "fotos/EntrataVJersey.jpg"
     },
     {
       "id": "EQP004",
-      "marca": "Van Rysel",
-      "modelo": "RCR",
+      "marca": "Assos",
+      "modelo": "Mille GT Bib Shorts S11 BlackSeries",
       "categoria": "Roupa de ciclismo",
-      "descricao": "Jersey de ciclismo de desempenho.",
-      "preco": 99.99,
+      "descricao": "Calções de ciclismo de resistência (endurance) de referência da marca suíça ASSOS.",
+      "preco": 160,
       "moeda": "EUR",
-      "imagem": "RCR.jpg"
+      "imagem": "fotos/Assos-Mille-GT-Bib-Shorts-S11-BlackSeries.jpg"
     },
     {
       "id": "EQP005",
@@ -222,7 +222,7 @@
       "descricao": "Sapatos de estrada com sistema de aperto BOA.",
       "preco": 139.99,
       "moeda": "EUR",
-      "imagem": "RC5.jpg"
+      "imagem": "fotos/RC5(SH-RC502).jpeg"
     },
     {
       "id": "EQP006",
@@ -232,7 +232,7 @@
       "descricao": "Sapatos versáteis para gravel e BTT.",
       "preco": 149.99,
       "moeda": "EUR",
-      "imagem": "TerraAtlas.jpg"
+      "imagem": "fotos/TerraAtlas.jpg"
     },
     {
       "id": "EQP007",
@@ -242,17 +242,17 @@
       "descricao": "Óculos desportivos com lente ampla.",
       "preco": 169.99,
       "moeda": "EUR",
-      "imagem": "SutroLite.jpg"
+      "imagem": "fotos/SutroLite.jpg"
     },
     {
       "id": "EQP008",
-      "marca": "100%",
-      "modelo": "S3",
+      "marca": "DIMANDA",
+      "modelo": "Flow 2",
       "categoria": "Óculos",
-      "descricao": "Óculos desportivos para ciclismo.",
-      "preco": 159.99,
+      "descricao": "Óculos desportivos inteligentes da marca portuguesa DIMANDA desenhados para ciclismo, BTT, gravel e corrida.",
+      "preco": 129.99,
       "moeda": "EUR",
-      "imagem": "S3.jpg"
+      "imagem": "fotos/Flow2.jpg"
     },
     {
       "id": "EQP009",
@@ -260,9 +260,18 @@
       "modelo": "Ultra",
       "categoria": "Capacetes",
       "descricao": "Capacete inteligente com iluminação LED integrada e indicadores de mudança de direção.",
-      "preco": 119.70,
+      "preco": 119.7,
       "moeda": "EUR",
-      "imagem": "Ultra.jpg"
+      "imagem": "fotos/LumosUltra.jpg"
+    }
+  ],
+  "clientes": [
+    {
+      "nome": "Rui Faria",
+      "email": "ruifaria9@ua.pt",
+      "password": "624a8a1608dd392a161db7f5188961590cfbd1ddbb9168bb6d39cae390d9afc2",
+      "criadoEm": "2026-12-03T22:20:49.699Z",
+      "id": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
-import MainPage from './MainPage.jsx'
+import Site from './Site.jsx'
 
 function App() {
-  return <MainPage />
+  return <Site />
 }
 
 export default App
