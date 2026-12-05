@@ -125,3 +125,9 @@
   width: auto;
   }
 }
+
+.navbar__logo img { height: 60px; width: auto; display: block; }
+
+@media (max-width: 480px) {
+  .navbar__logo img { height: 38px; }
+}

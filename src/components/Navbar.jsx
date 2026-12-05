@@ -76,7 +76,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <Link to="/" className="navbar__logo" aria-label="PedalaRia - página inicial" onClick={fecharMenu}>
-        <img src={logo} alt="PedalaRia" style={{ height: '60px', width: 'auto', display: 'block' }} />
+        <img src={logo} alt="PedalaRia" />
       </Link>
 
       <input type="checkbox" id="menu-toggle" className="navbar__toggle" />
