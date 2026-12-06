@@ -47,3 +47,15 @@ export function urlImagem(nome) {
 export function formatarPreco(valor, moeda = 'EUR') {
   return new Intl.NumberFormat('pt-PT', { style: 'currency', currency: moeda }).format(valor)
 }
+
+// Em que lista do json-server está um produto (pelo prefixo do id)
+export function listaDoId(id) {
+  if (id.startsWith('ACE')) return 'acessorios'
+  if (id.startsWith('EQP')) return 'equipamentos'
+  return 'bicicletas'
+}
+
+// Endereço da página de um produto
+export function caminhoProduto(id) {
+  return listaDoId(id) === 'bicicletas' ? `/bicicletas/${id}` : `/produto/${id}`
+}

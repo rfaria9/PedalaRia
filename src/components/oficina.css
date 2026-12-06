@@ -1,0 +1,197 @@
+/* Páginas da oficina: serviços e marcações */
+
+.pagina--larga {
+  max-width: 1100px;
+}
+
+/* ===== Serviços ===== */
+.servicos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+
+.servico {
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.servico__nome {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.servico__descricao {
+  flex: 1;
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.servico__info {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--cor-destaque);
+}
+
+.servico__marcar {
+  padding: 10px 14px;
+  border: 1px solid var(--cor-texto);
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.servico__marcar:hover {
+  background: var(--cor-texto);
+  color: #fff;
+}
+
+/* ===== Marcações ===== */
+.marcacao {
+  max-width: 640px;
+}
+
+.marcacao__campo {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.marcacao__campo > span,
+.marcacao__horarios legend {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.marcacao__campo select,
+.marcacao__campo input,
+.marcacao__campo textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+}
+
+.marcacao__campo textarea {
+  resize: vertical;
+}
+
+.marcacao__campo--data input {
+  max-width: 220px;
+}
+
+.marcacao__horarios {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.horarios {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.horario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.horario:hover:not(:disabled) {
+  border-color: var(--cor-texto);
+}
+
+.horario--ativo {
+  border-color: var(--cor-texto);
+  background: var(--cor-texto);
+  color: #fff;
+}
+
+.horario:disabled {
+  color: #aaa;
+  background: #f4f4f4;
+  cursor: not-allowed;
+}
+
+.horario small {
+  font-size: 0.7rem;
+}
+
+.marcacao__nota {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.marcacao__enviar {
+  width: 100%;
+  max-width: 640px;
+  height: 48px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cor-texto);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.marcacao__enviar:hover:not(:disabled) {
+  background: #333;
+}
+
+.marcacao__enviar:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.marcacao__resumo {
+  max-width: 640px;
+  margin: 0 0 24px;
+}
+
+.marcacao__resumo li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.marcacao__resumo span {
+  display: inline-block;
+  min-width: 90px;
+  font-weight: 600;
+}
+
+@media (max-width: 980px) {
+  .servicos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .servicos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .horarios {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -10,24 +10,32 @@ import DetalheProduto from './DetalheProduto.jsx'
 export default function PaginaDetalhe({ buscar, grupo, categoria, comTamanhos = false }) {
 
     const { id } = useParams()
-    const [produto, setProduto] = useState(null)
-    const [estado, setEstado] = useState('a-carregar')
+
+    // Guardamos o id a que o resultado pertence. Se o id do endereço for outro,
+    // ainda estamos a carregar (não é preciso pôr o estado a zero no useEffect).
+    const [resultado, setResultado] = useState({ id: null, produto: null, falhou: false })
 
     useEffect(() => {
 
-        setEstado('a-carregar')
+        let cancelado = false
 
         buscar(id)
-            .then(resultado => {
-                setProduto(resultado)
-                setEstado(resultado ? 'ok' : 'erro')
+            .then(produto => {
+                if (!cancelado) setResultado({ id, produto, falhou: false })
             })
             .catch(erro => {
                 console.log(erro)
-                setEstado('falhou')
+                if (!cancelado) setResultado({ id, produto: null, falhou: true })
             })
 
-    }, [id])
+        return () => { cancelado = true }
+
+    }, [buscar, id])
+
+    const aCarregar = resultado.id !== id
+    const falhou = !aCarregar && resultado.falhou
+    const produto = aCarregar ? null : resultado.produto
+    const naoExiste = !aCarregar && !falhou && !produto
 
     const cat = produto ? categoria(produto) : null
 
@@ -50,15 +58,21 @@ export default function PaginaDetalhe({ buscar, grupo, categoria, comTamanhos = 
                     )}
                 </nav>
 
-                {estado === 'a-carregar' && <p className="produto__carregar">A carregar...</p>}
-                {estado === 'erro' && <p className="produto__carregar">Produto não encontrado.</p>}
-                {estado === 'falhou' && (
+                {aCarregar && <p className="produto__carregar">A carregar...</p>}
+                {naoExiste && <p className="produto__carregar">Produto não encontrado.</p>}
+                {falhou && (
                     <p className="produto__carregar">
                         Não foi possível carregar os dados. O json-server está ligado?
                     </p>
                 )}
 
-                {estado === 'ok' && <DetalheProduto key={produto.id} produto={produto} comTamanhos={comTamanhos} />}
+                {produto && (
+                    <DetalheProduto
+                        key={produto.id}
+                        produto={produto}
+                        comTamanhos={comTamanhos}
+                    />
+                )}
             </main>
         </>
     )

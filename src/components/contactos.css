@@ -1,0 +1,97 @@
+/* Página de contactos */
+@import './oficina.css';
+
+.contactos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 8px;
+}
+
+.contacto__titulo {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+.contacto__linha {
+  margin: 0;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.contacto__linha a:hover {
+  text-decoration: underline;
+}
+
+.contactos__divisor {
+  margin: 56px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+.fundadores__titulo {
+  margin: 0 0 32px;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
+
+.fundadores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.fundadores__foto {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 36px;
+  border-radius: 8px;
+  background: #eef6f8;
+}
+
+.fundadores__foto--vazia {
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--cor-destaque);
+}
+
+.fundador__nome {
+  margin: 0 0 2px;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.fundador__especialidade {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cor-destaque);
+}
+
+.fundador__texto {
+  margin: 0;
+  color: #333;
+}
+
+@media (max-width: 980px) {
+  .contactos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .contactos,
+  .fundadores {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

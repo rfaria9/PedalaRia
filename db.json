@@ -8,7 +8,23 @@
       "descricao": "Bicicleta de estrada aerodinâmica em carbono, orientada para velocidade e competição.",
       "preco": 7999.99,
       "moeda": "EUR",
-      "imagem": "fotos/FoilRcPro.jpg"
+      "imagem": "fotos/FoilRcPro.jpg",
+      "caracteristicas": [
+        "Quadro FOIL RC HMX em carbono",
+        "Transmissão Shimano Dura-Ace Di2 de 24 velocidades",
+        "Rodas Syncros Capital 60 CF",
+        "Pneus Schwalbe PRO ONE Aero 700x28C",
+        "Componentes Syncros em carbono"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 1,
+        "S": 2,
+        "M": 2,
+        "L": 1,
+        "XL": 0,
+        "XXL": 0
+      }
     },
     {
       "id": "EST002",
@@ -18,7 +34,23 @@
       "descricao": "Bicicleta de estrada em carbono, polivalente e orientada para desempenho.",
       "preco": 3799.99,
       "moeda": "EUR",
-      "imagem": "fotos/COLNAGO_V4_BIANCO_-_laterale_bagliore_oro.jpg"
+      "imagem": "fotos/COLNAGO_V4_BIANCO_-_laterale_bagliore_oro.jpg",
+      "caracteristicas": [
+        "Quadro monocoque em carbono",
+        "Shimano Ultegra Di2 2x12",
+        "Pedaleiro 52-36 e cassete 11-34",
+        "Travões hidráulicos de disco (160/140 mm)",
+        "Pneus Pirelli P7 Sport 700x28 (até 32 mm)"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 1,
+        "S": 2,
+        "M": 1,
+        "L": 4,
+        "XL": 0,
+        "XXL": 0
+      }
     },
     {
       "id": "EST003",
@@ -28,7 +60,23 @@
       "descricao": "Bicicleta de estrada em alumínio equipada com transmissão Shimano 105.",
       "preco": 1599,
       "moeda": "EUR",
-      "imagem": "fotos/EDR-AF-105.jpg"
+      "imagem": "fotos/EDR-AF-105.jpg",
+      "caracteristicas": [
+        "Quadro em alumínio com geometria de resistência",
+        "Shimano 105 R7000 de 11 velocidades",
+        "Pedaleiro 50/34 e cassete 11-32",
+        "Rodas Fulcrum Racing 6 em alumínio",
+        "Pneus Michelin Lithion 2 de 25 mm (aceita 28 mm)"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 3,
+        "S": 5,
+        "M": 6,
+        "L": 4,
+        "XL": 2,
+        "XXL": 0
+      }
     },
     {
       "id": "BTT001",
@@ -38,7 +86,23 @@
       "descricao": "Bicicleta hardtail de cross-country com quadro em alumínio.",
       "preco": 899.99,
       "moeda": "EUR",
-      "imagem": "fotos/Scale60.jpg"
+      "imagem": "fotos/Scale60.jpg",
+      "caracteristicas": [
+        "Quadro em alumínio Low Impact Alloy, rodas de 29\"",
+        "Forquilha RockShox Judy Silver TK com 100 mm",
+        "Shimano Deore de 12 velocidades, cassete 11-51",
+        "Travões hidráulicos Shimano MT200 (180/160 mm)",
+        "Pneus Maxxis Rekon Race 29x2,4\""
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 2,
+        "S": 4,
+        "M": 6,
+        "L": 5,
+        "XL": 3,
+        "XXL": 1
+      }
     },
     {
       "id": "BTT002",
@@ -48,7 +112,23 @@
       "descricao": "Bicicleta de cross-country orientada para competição.",
       "preco": 2499,
       "moeda": "EUR",
-      "imagem": "fotos/RockriderRace900.jpg"
+      "imagem": "fotos/RockriderRace900.jpg",
+      "caracteristicas": [
+        "Quadro em carbono, rodas de 29\"",
+        "Forquilha RockShox Reba RL com 100 mm",
+        "SRAM GX Eagle de 12 velocidades (10-52)",
+        "Travões SRAM Level T (180/160 mm)",
+        "Rodas Mavic Crossmax tubeless ready"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 0,
+        "S": 0,
+        "M": 2,
+        "L": 1,
+        "XL": 0,
+        "XXL": 0
+      }
     },
     {
       "id": "BTT003",
@@ -58,7 +138,23 @@
       "descricao": "Bicicleta de montanha de suspensão total para trilhos e cross-country.",
       "preco": 1498.49,
       "moeda": "EUR",
-      "imagem": "fotos/BICICLETA-SCOTT-SPARK-970-BLUE.jpg"
+      "imagem": "fotos/BICICLETA-SCOTT-SPARK-970-BLUE.jpg",
+      "caracteristicas": [
+        "Quadro em alumínio Spark Alloy, rodas de 29\"",
+        "Suspensão total 130/120 mm",
+        "Forquilha RockShox Judy e amortecedor X-Fusion NUDE 5",
+        "SRAM NX Eagle de 12 velocidades (11-50)",
+        "Travões hidráulicos Shimano MT201"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 1,
+        "S": 3,
+        "M": 3,
+        "L": 2,
+        "XL": 1,
+        "XXL": 0
+      }
     },
     {
       "id": "GRV001",
@@ -68,7 +164,23 @@
       "descricao": "Bicicleta gravel em carbono para estradões, aventura e longas distâncias.",
       "preco": 3599.99,
       "moeda": "EUR",
-      "imagem": "fotos/AddictGravel30.jpg"
+      "imagem": "fotos/AddictGravel30.jpg",
+      "caracteristicas": [
+        "Quadro em carbono HMF",
+        "SRAM Rival XPLR AXS eletrónico de 13 velocidades",
+        "Cassete 10-46",
+        "Rodas Syncros Capital GR 35 CF II",
+        "Pneus Schwalbe G-One RX Pro 700x50"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 0,
+        "S": 1,
+        "M": 1,
+        "L": 1,
+        "XL": 0,
+        "XXL": 0
+      }
     },
     {
       "id": "GRV002",
@@ -78,7 +190,23 @@
       "descricao": "Bicicleta gravel em carbono com geometria desportiva.",
       "preco": 4299.99,
       "moeda": "EUR",
-      "imagem": "fotos/G4X-MTYL-colnago.jpg"
+      "imagem": "fotos/G4X-MTYL-colnago.jpg",
+      "caracteristicas": [
+        "Quadro monocoque e forquilha em carbono",
+        "Grupo SRAM XPLR AXS 1x ou Shimano GRX (conforme versão)",
+        "Travões de disco hidráulicos de 160 mm",
+        "Pneus Pirelli Cinturato Gravel 40 (folga até 42 mm)",
+        "Rodas Vision SC 45 em carbono ou Fulcrum Lite ER em alumínio"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 1,
+        "S": 0,
+        "M": 2,
+        "L": 1,
+        "XL": 1,
+        "XXL": 0
+      }
     },
     {
       "id": "GRV003",
@@ -88,7 +216,23 @@
       "descricao": "Bicicleta gravel em alumínio para utilização mista em estrada e caminhos.",
       "preco": 859,
       "moeda": "EUR",
-      "imagem": "fotos/VanRyselGRVLAF.jpg"
+      "imagem": "fotos/VanRyselGRVLAF.jpg",
+      "caracteristicas": [
+        "Quadro em alumínio 6061 e forquilha em carbono",
+        "Shimano GRX 610 2x12",
+        "Pedaleiro 30/46 e cassete 11-36",
+        "Travões hidráulicos de 160 mm",
+        "Pneus Continental Terra Trail 40 (até 50 mm)"
+      ],
+      "stock": {
+        "XXS": 0,
+        "XS": 4,
+        "S": 6,
+        "M": 8,
+        "L": 6,
+        "XL": 3,
+        "XXL": 1
+      }
     }
   ],
   "acessorios": [
@@ -100,7 +244,15 @@
       "descricao": "Ciclocomputador GPS com métricas de treino e navegação.",
       "preco": 349.99,
       "moeda": "EUR",
-      "imagem": "fotos/Edge540.jpg"
+      "imagem": "fotos/Edge540.jpg",
+      "caracteristicas": [
+        "Ecrã de 2,6\" (246x322) com comando por botões",
+        "GNSS multibanda (GPS, GLONASS, Galileo)",
+        "Autonomia até 26 horas",
+        "Resistente à água IPX7",
+        "Mapas, ClimbPro e 16 GB de memória"
+      ],
+      "stock": 12
     },
     {
       "id": "ACE002",
@@ -110,7 +262,15 @@
       "descricao": "Ciclocomputador GPS compacto com navegação.",
       "preco": 279.99,
       "moeda": "EUR",
-      "imagem": "fotos/ELEMNTBOLT3.jpg"
+      "imagem": "fotos/ELEMNTBOLT3.jpg",
+      "caracteristicas": [
+        "Ecrã TFT a cores de 2,3\" antirreflexo",
+        "Autonomia até 20 horas",
+        "GPS de dupla banda",
+        "Wi-Fi, Bluetooth, ANT+ e USB-C",
+        "Navegação Back on Track e Route to Start"
+      ],
+      "stock": 7
     },
     {
       "id": "ACE003",
@@ -120,7 +280,15 @@
       "descricao": "Pedais de estrada SPD-SL.",
       "preco": 79.99,
       "moeda": "EUR",
-      "imagem": "fotos/PD-R550.jpg"
+      "imagem": "fotos/PD-R550.jpg",
+      "caracteristicas": [
+        "Peso de 310 g o par",
+        "Corpo em resina com placa de aço inoxidável",
+        "Tacos SM-SH11 incluídos",
+        "Tensão de libertação ajustável",
+        "Plataforma larga para maior estabilidade"
+      ],
+      "stock": 15
     },
     {
       "id": "ACE004",
@@ -130,7 +298,15 @@
       "descricao": "Pedais de encaixe SPD de dupla face para BTT e utilização versátil.",
       "preco": 49.99,
       "moeda": "EUR",
-      "imagem": "fotos/PDM520.jpg"
+      "imagem": "fotos/PDM520.jpg",
+      "caracteristicas": [
+        "Pedal SPD de dupla face",
+        "Peso de 380 g o par",
+        "Eixo em chromoly",
+        "Tensão de libertação ajustável",
+        "Tacos SM-SH51 incluídos"
+      ],
+      "stock": 20
     },
     {
       "id": "ACE005",
@@ -140,7 +316,15 @@
       "descricao": "Luz dianteira recarregável para bicicleta.",
       "preco": 64.99,
       "moeda": "EUR",
-      "imagem": "fotos/LiteDrive1200+.jpg"
+      "imagem": "fotos/LiteDrive1200+.jpg",
+      "caracteristicas": [
+        "Até 1200 lúmenes com 8 LED",
+        "Até 60 horas de autonomia no modo económico",
+        "7 modos de iluminação",
+        "Bateria de 3800 mAh com carga USB-C",
+        "Alumínio, 174 g, IPX7"
+      ],
+      "stock": 9
     },
     {
       "id": "ACE006",
@@ -150,7 +334,15 @@
       "descricao": "Radar traseiro com luz integrada para aumentar a visibilidade do ciclista.",
       "preco": 199.99,
       "moeda": "EUR",
-      "imagem": "fotos/VariaRTL515.jpg"
+      "imagem": "fotos/VariaRTL515.jpg",
+      "caracteristicas": [
+        "Radar de trânsito com alcance até 140 m",
+        "Luz de 20 a 65 lúmenes",
+        "Autonomia de 6 h (fixa) ou 16 h (intermitente)",
+        "Resistente à água IPX7",
+        "Compatível com Garmin Edge e app Varia (ANT+/Bluetooth)"
+      ],
+      "stock": 3
     },
     {
       "id": "ACE007",
@@ -160,7 +352,15 @@
       "descricao": "Bolsa de selim de grande capacidade para bikepacking.",
       "preco": 119.99,
       "moeda": "EUR",
-      "imagem": "fotos/BackLoader10L.jpg"
+      "imagem": "fotos/BackLoader10L.jpg",
+      "caracteristicas": [
+        "Capacidade de 10 L com fecho roll-top",
+        "Peso de 480 g",
+        "Exterior repelente de água e interior impermeável",
+        "Fixação ao selim por tiras",
+        "Carga máxima de 5 kg e ponto para luz traseira"
+      ],
+      "stock": 5
     },
     {
       "id": "ACE008",
@@ -170,7 +370,15 @@
       "descricao": "Bolsa semirrígida de 0,6L, fácil de fixar em qualquer selim de bicicleta e com fácil acesso aos pertences.",
       "preco": 11.95,
       "moeda": "EUR",
-      "imagem": "fotos/EASYM0,6L.jpg"
+      "imagem": "fotos/EASYM0,6L.jpg",
+      "caracteristicas": [
+        "Capacidade de 0,6 L, semirrígida",
+        "Cabe câmara-de-ar 700x35-45, 2 desmonta-pneus e multiferramenta",
+        "Poliéster com revestimento PU",
+        "Fixa ao selim ou espigão com 2 tiras de velcro",
+        "Fecho de correr (não impermeável)"
+      ],
+      "stock": 40
     }
   ],
   "equipamentos": [
@@ -182,7 +390,15 @@
       "descricao": "Capacete de estrada com sistema de proteção MIPS.",
       "preco": 119.99,
       "moeda": "EUR",
-      "imagem": "fotos/SyntaxMIPS.jpg"
+      "imagem": "fotos/SyntaxMIPS.jpg",
+      "caracteristicas": [
+        "Tecnologia MIPS integrada",
+        "Ajuste Roc Loc 5 Air MIPS",
+        "25 ventilações Wind Tunnel",
+        "Cerca de 280 g (tamanho M), norma EN 1078",
+        "Casco in-mold com almofadas IONIC+"
+      ],
+      "stock": 8
     },
     {
       "id": "EQP002",
@@ -192,7 +408,15 @@
       "descricao": "Capacete de ciclismo com proteção MIPS.",
       "preco": 69.99,
       "moeda": "EUR",
-      "imagem": "fotos/AlignIIMIPS.jpg"
+      "imagem": "fotos/AlignIIMIPS.jpg",
+      "caracteristicas": [
+        "Camada MIPS de baixa fricção",
+        "Sistema de ajuste Headset SX",
+        "Casco in-mold",
+        "Classificação de 5 estrelas Virginia Tech",
+        "Tamanhos S/M, M/L e XL"
+      ],
+      "stock": 14
     },
     {
       "id": "EQP003",
@@ -202,7 +426,15 @@
       "descricao": "Jersey de ciclismo de estrada.",
       "preco": 89.99,
       "moeda": "EUR",
-      "imagem": "fotos/EntrataVJersey.jpg"
+      "imagem": "fotos/EntrataVJersey.jpg",
+      "caracteristicas": [
+        "Tecido ProSecco GT",
+        "Mangas em malha elástica com acabamento de corte cru",
+        "Fecho YKK Vislon integral e 3 bolsos",
+        "Painéis laterais em malha",
+        "Corte regular, 179 g, para 18-34 °C"
+      ],
+      "stock": 6
     },
     {
       "id": "EQP004",
@@ -212,7 +444,15 @@
       "descricao": "Calções de ciclismo de resistência (endurance) de referência da marca suíça ASSOS.",
       "preco": 160,
       "moeda": "EUR",
-      "imagem": "fotos/Assos-Mille-GT-Bib-Shorts-S11-BlackSeries.jpg"
+      "imagem": "fotos/Assos-Mille-GT-Bib-Shorts-S11-BlackSeries.jpg",
+      "caracteristicas": [
+        "Almofada GT S11 de 12 mm",
+        "Espuma 3D Waffle em 3 camadas",
+        "Alças rollBar",
+        "Tecido QUARTZ com poliamida reciclada",
+        "Bainha PILtec e cintura zeroPressure"
+      ],
+      "stock": 5
     },
     {
       "id": "EQP005",
@@ -222,7 +462,15 @@
       "descricao": "Sapatos de estrada com sistema de aperto BOA.",
       "preco": 139.99,
       "moeda": "EUR",
-      "imagem": "fotos/RC5(SH-RC502).jpeg"
+      "imagem": "fotos/RC5(SH-RC502).jpeg",
+      "caracteristicas": [
+        "Fecho com dial BOA L6",
+        "Gáspea em malha TPU e sintético",
+        "Estrutura envolvente",
+        "Entressola em nylon com fibra de carbono",
+        "Compatível com tacos SPD-SL"
+      ],
+      "stock": 4
     },
     {
       "id": "EQP006",
@@ -232,7 +480,15 @@
       "descricao": "Sapatos versáteis para gravel e BTT.",
       "preco": 149.99,
       "moeda": "EUR",
-      "imagem": "fotos/TerraAtlas.jpg"
+      "imagem": "fotos/TerraAtlas.jpg",
+      "caracteristicas": [
+        "Fecho com um dial BOA",
+        "Gáspea em PU ventilada com reforço TPU",
+        "Sola em nylon com outsole X5",
+        "Índice de rigidez 5 com placa de nylon",
+        "Corte baixo, ajuste regular"
+      ],
+      "stock": 2
     },
     {
       "id": "EQP007",
@@ -242,7 +498,15 @@
       "descricao": "Óculos desportivos com lente ampla.",
       "preco": 169.99,
       "moeda": "EUR",
-      "imagem": "fotos/SutroLite.jpg"
+      "imagem": "fotos/SutroLite.jpg",
+      "caracteristicas": [
+        "Lente em policarbonato resistente a impacto",
+        "Lentes Prizm disponíveis",
+        "Armação O Matter semi-aro",
+        "Unobtainium nas plaquetas e hastes",
+        "Lente ampla com boa ventilação"
+      ],
+      "stock": 10
     },
     {
       "id": "EQP008",
@@ -252,7 +516,15 @@
       "descricao": "Óculos desportivos inteligentes da marca portuguesa DIMANDA desenhados para ciclismo, BTT, gravel e corrida.",
       "preco": 129.99,
       "moeda": "EUR",
-      "imagem": "fotos/Flow2.jpg"
+      "imagem": "fotos/Flow2.jpg",
+      "caracteristicas": [
+        "Lentes polarizadas e fotocromáticas UV400",
+        "Altifalantes direcionais",
+        "Microfone e controlo tátil",
+        "Bateria até 7 h, carga em cerca de 1 h (magnética)",
+        "IPX5 e garantia de 3 anos"
+      ],
+      "stock": 5
     },
     {
       "id": "EQP009",
@@ -262,7 +534,15 @@
       "descricao": "Capacete inteligente com iluminação LED integrada e indicadores de mudança de direção.",
       "preco": 119.7,
       "moeda": "EUR",
-      "imagem": "fotos/LumosUltra.jpg"
+      "imagem": "fotos/LumosUltra.jpg",
+      "caracteristicas": [
+        "30 LED brancos e 64 vermelhos (até 284 lm)",
+        "Indicadores de mudança de direção com comando Remote Lite incluído",
+        "Bateria de 1100 mAh (4-10 h) com carga USB-C",
+        "IPX6 e Bluetooth 4.0",
+        "370 g (M-L), 9 ventilações, EN 1078/CPSC"
+      ],
+      "stock": 1
     }
   ],
   "clientes": [
@@ -270,8 +550,91 @@
       "nome": "Rui Faria",
       "email": "ruifaria9@ua.pt",
       "password": "624a8a1608dd392a161db7f5188961590cfbd1ddbb9168bb6d39cae390d9afc2",
-      "criadoEm": "2026-12-03T22:20:49.699Z",
+      "criadoEm": "2026-12-06T11:40:30.671Z",
       "id": 1
     }
-  ]
+  ],
+  "servicos": [
+    {
+      "id": 1,
+      "nome": "Bikefit",
+      "descricao": "Ajuste da posição na bicicleta (selim, avanço, pedais e guiador) com análise da tua pedalada, para mais conforto e menos lesões.",
+      "duracao": 90,
+      "preco": 150,
+      "moeda": "EUR"
+    },
+    {
+      "id": 2,
+      "nome": "Revisão geral",
+      "descricao": "Inspeção completa: quadro, rolamentos, transmissão, travões, rodas e parafusaria, com limpeza e lubrificação.",
+      "duracao": 120,
+      "preco": 70,
+      "moeda": "EUR"
+    },
+    {
+      "id": 3,
+      "nome": "Afinação de mudanças",
+      "descricao": "Ajuste de desviadores, cabos e índices para mudanças rápidas e silenciosas, mecânicas ou eletrónicas.",
+      "duracao": 45,
+      "preco": 25,
+      "moeda": "EUR"
+    },
+    {
+      "id": 4,
+      "nome": "Travões e purga",
+      "descricao": "Substituição de pastilhas, centragem de discos e purga do sistema hidráulico para uma travagem firme.",
+      "duracao": 60,
+      "preco": 35,
+      "moeda": "EUR"
+    },
+    {
+      "id": 5,
+      "nome": "Centragem de rodas",
+      "descricao": "Correção de empenos laterais e verticais, e tensão uniforme dos raios.",
+      "duracao": 45,
+      "preco": 20,
+      "moeda": "EUR"
+    },
+    {
+      "id": 6,
+      "nome": "Pneus e tubeless",
+      "descricao": "Montagem de pneus e câmaras-de-ar, ou conversão para tubeless com líquido vedante.",
+      "duracao": 45,
+      "preco": 25,
+      "moeda": "EUR"
+    },
+    {
+      "id": 7,
+      "nome": "Suspensão",
+      "descricao": "Manutenção de forquilha e amortecedor: limpeza, óleo, vedantes e regulação da pressão ao teu peso.",
+      "duracao": 90,
+      "preco": 60,
+      "moeda": "EUR"
+    },
+    {
+      "id": 8,
+      "nome": "Limpeza e transmissão",
+      "descricao": "Lavagem completa e desengorduramento de corrente, cassete e pedaleiro, com lubrificação final.",
+      "duracao": 60,
+      "preco": 30,
+      "moeda": "EUR"
+    },
+    {
+      "id": 9,
+      "nome": "Montagem de bicicleta nova",
+      "descricao": "Montagem e afinação final de uma bicicleta nova, pronta a rolar em segurança.",
+      "duracao": 90,
+      "preco": 55,
+      "moeda": "EUR"
+    }
+  ],
+  "carrinhos": [
+    {
+      "id": 1,
+      "itens": [],
+      "atualizadoEm": "2026-12-06T12:59:46.316Z"
+    }
+  ],
+  "encomendas": [],
+  "marcacoes": []
 }

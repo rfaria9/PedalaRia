@@ -4,7 +4,9 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './styles.css'
 
 import App from './App.jsx'
-import { AuthProvider } from './context/AuthContext.jsx'
+import { AuthProvider } from './context/AuthProvider.jsx'
+import { CarrinhoProvider } from './context/CarrinhoProvider.jsx'
+import Carrinho from './pages/Carrinho.jsx'
 import ModalAuth from './components/ModalAuth.jsx'
 import ScrollToTop from './components/ScrollToTop.jsx'
 
@@ -25,11 +27,13 @@ import Oculos from './pages/Oculos.jsx'
 import Servicos from './pages/Servicos.jsx'
 import Marcacoes from './pages/Marcacoes.jsx'
 import Contactos from './pages/Contactos.jsx'
+import NaoEncontrada from './pages/NaoEncontrada.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <AuthProvider>
+       <CarrinhoProvider>
         <ScrollToTop />
 
         <Routes>
@@ -59,10 +63,13 @@ createRoot(document.getElementById('root')).render(
           <Route path="/oficina/servicos" element={<Servicos />} />
           <Route path="/oficina/marcacoes" element={<Marcacoes />} />
           <Route path="/contactos" element={<Contactos />} />
+          <Route path="/carrinho" element={<Carrinho />} />
+          <Route path="*" element={<NaoEncontrada />} />
         </Routes>
 
         {/* Pop-up de entrar / registar (abre a partir da navbar) */}
         <ModalAuth />
+       </CarrinhoProvider>
       </AuthProvider>
     </BrowserRouter>
   </StrictMode>,

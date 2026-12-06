@@ -11,22 +11,29 @@ import './catalogo.css'
 // para(produto): endereço da página de cada produto
 export default function PaginaTodos({ lista, titulo, para }) {
 
-    const [produtos, setProdutos] = useState(null)
-    const [falhou, setFalhou] = useState(false)
+    // Guardamos a lista a que o resultado pertence (ver PaginaDetalhe)
+    const [resultado, setResultado] = useState({ lista: null, produtos: null, falhou: false })
 
     useEffect(() => {
 
-        setProdutos(null)
-        setFalhou(false)
+        let cancelado = false
 
         buscarTodos(lista)
-            .then(resultado => setProdutos(resultado))
+            .then(produtos => {
+                if (!cancelado) setResultado({ lista, produtos, falhou: false })
+            })
             .catch(erro => {
                 console.log(erro)
-                setFalhou(true)
+                if (!cancelado) setResultado({ lista, produtos: null, falhou: true })
             })
 
+        return () => { cancelado = true }
+
     }, [lista])
+
+    const aCarregar = resultado.lista !== lista
+    const falhou = !aCarregar && resultado.falhou
+    const produtos = aCarregar ? null : resultado.produtos
 
     const grupos = produtos ? agruparPorCategoria(produtos) : []
 

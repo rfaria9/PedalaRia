@@ -11,22 +11,30 @@ import './catalogo.css'
 // grupo/titulo: só servem para o título e o caminho no topo
 export default function PaginaCatalogo({ lista, categoria, grupo, titulo }) {
 
-    const [produtos, setProdutos] = useState(null)
-    const [falhou, setFalhou] = useState(false)
+    // Guardamos o pedido a que o resultado pertence (ver PaginaDetalhe)
+    const pedido = `${lista}|${categoria}`
+    const [resultado, setResultado] = useState({ pedido: null, produtos: null, falhou: false })
 
     useEffect(() => {
 
-        setProdutos(null)
-        setFalhou(false)
+        let cancelado = false
 
         buscarProdutos(lista, categoria)
-            .then(resultado => setProdutos(resultado))
+            .then(produtos => {
+                if (!cancelado) setResultado({ pedido, produtos, falhou: false })
+            })
             .catch(erro => {
                 console.log(erro)
-                setFalhou(true)
+                if (!cancelado) setResultado({ pedido, produtos: null, falhou: true })
             })
 
-    }, [lista, categoria])
+        return () => { cancelado = true }
+
+    }, [lista, categoria, pedido])
+
+    const aCarregar = resultado.pedido !== pedido
+    const falhou = !aCarregar && resultado.falhou
+    const produtos = aCarregar ? null : resultado.produtos
 
     return (
         <>

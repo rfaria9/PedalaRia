@@ -8,8 +8,10 @@ async function cifrar(texto) {
   return [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, '0')).join('')
 }
 
+// Devolve o cliente sem a palavra-passe cifrada
 function semPassword(cliente) {
-  const { password, ...resto } = cliente
+  const resto = { ...cliente }
+  delete resto.password
   return resto
 }
 

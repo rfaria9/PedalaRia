@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { buscarBicicletas } from '../services/buscarBicicleta'
 import { agruparPorCategoria, etiquetaCategoria } from '../services/categorias'
-import { useAuth } from '../context/AuthContext.jsx'
+import { useAuth } from '../context/useAuth.js'
+import { useCarrinho } from '../context/useCarrinho.js'
 import './navbar.css'
 import logo from '../assets/logo.jpg'
 
@@ -64,6 +65,7 @@ function fecharMenu() {
 function Navbar() {
 
   const { cliente, abrirModal, sair } = useAuth()
+  const { quantidadeTotal } = useCarrinho()
   const [bicicletas, setBicicletas] = useState([])
 
   useEffect(() => {
@@ -142,6 +144,14 @@ function Navbar() {
       </nav>
 
       <div className="navbar__auth">
+        <Link to="/carrinho" className="navbar__carrinho" aria-label={`Carrinho (${quantidadeTotal} artigos)`} onClick={fecharMenu}>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M3 4h2l2.4 11h10.2L20 7H6.2" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="9" cy="19.5" r="1.4" fill="currentColor" />
+            <circle cx="17" cy="19.5" r="1.4" fill="currentColor" />
+          </svg>
+          {quantidadeTotal > 0 && <span className="navbar__contador">{quantidadeTotal}</span>}
+        </Link>
         {cliente ? (
           <>
             <span className="navbar__ola">Olá, {cliente.nome.split(' ')[0]}</span>

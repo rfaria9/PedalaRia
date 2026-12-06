@@ -141,3 +141,83 @@ a.cartao {
   font-weight: 400;
   color: #666;
 }
+
+/* ===== Consultar disponibilidade ===== */
+.stock__botao {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--cor-texto);
+  margin-top: 12px;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--cor-texto);
+  font-weight: 600;
+  transition: background 0.15s, color 0.15s;
+}
+
+.stock__botao:hover:not(:disabled) {
+  background: var(--cor-texto);
+  color: #fff;
+}
+
+.stock__botao:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.stock__estado {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+.stock__estado span {
+  display: block;
+}
+
+.stock__titulo {
+  display: block;
+}
+
+.stock__ponto {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: #888;
+}
+
+.stock__estado--disponivel { background: #edf7ee; }
+.stock__estado--disponivel .stock__ponto { background: #2e8b3d; }
+.stock__estado--poucas { background: #fff6e5; }
+.stock__estado--poucas .stock__ponto { background: #d98a00; }
+.stock__estado--esgotado { background: #fdecec; }
+.stock__estado--esgotado .stock__ponto { background: #c0392b; }
+
+.stock__loja {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+
+.tamanhos__botao--esgotado {
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.stock__adicionado {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  color: #2e8b3d;
+}
+
+.stock__adicionado a {
+  color: var(--cor-texto);
+  font-weight: 600;
+  text-decoration: underline;
+}

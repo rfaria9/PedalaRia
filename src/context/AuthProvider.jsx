@@ -1,7 +1,6 @@
-import { createContext, useContext, useState } from 'react'
+import { useState, useCallback } from 'react'
+import { AuthContext } from './authContext.js'
 import { registarCliente, entrarCliente } from '../services/clientes'
-
-const AuthContext = createContext(null)
 
 const CHAVE = 'pedalaria-cliente'
 
@@ -27,6 +26,8 @@ export function AuthProvider({ children }) {
   const [cliente, setCliente] = useState(lerGuardado)
   const [modal, setModal] = useState(null) // null | 'entrar' | 'registar'
 
+  const fecharModal = useCallback(() => setModal(null), [])
+
   async function entrar(email, password) {
     const c = await entrarCliente(email, password)
     setCliente(c)
@@ -48,21 +49,9 @@ export function AuthProvider({ children }) {
 
   return (
     <AuthContext.Provider
-      value={{
-        cliente,
-        modal,
-        abrirModal: setModal,
-        fecharModal: () => setModal(null),
-        entrar,
-        registar,
-        sair,
-      }}
+      value={{ cliente, modal, abrirModal: setModal, fecharModal, entrar, registar, sair }}
     >
       {children}
     </AuthContext.Provider>
   )
-}
-
-export function useAuth() {
-  return useContext(AuthContext)
 }
