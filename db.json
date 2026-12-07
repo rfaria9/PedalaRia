@@ -21,7 +21,7 @@
         "XS": 1,
         "S": 2,
         "M": 2,
-        "L": 1,
+        "L": 5,
         "XL": 0,
         "XXL": 0
       }
@@ -378,7 +378,7 @@
         "Fixa ao selim ou espigão com 2 tiras de velcro",
         "Fecho de correr (não impermeável)"
       ],
-      "stock": 40
+      "stock": 39
     }
   ],
   "equipamentos": [
@@ -632,7 +632,7 @@
     {
       "id": 1,
       "itens": [],
-      "atualizadoEm": "2026-12-06T12:59:46.316Z"
+      "atualizadoEm": "2026-12-07T18:14:51.645Z"
     }
   ],
   "encomendas": [],

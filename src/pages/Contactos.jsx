@@ -13,7 +13,7 @@ const CONTACTOS = [
 ]
 
 // Uma só fotografia dos dois fundadores: public/fundadores/fundadores.jpg
-const FOTO_FUNDADORES = '/fundadores/fundadores.jpg'
+const FOTO_FUNDADORES = 'fotos/fundadores.jpeg'
 
 const FUNDADORES = [
   {
