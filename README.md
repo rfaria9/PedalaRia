@@ -1,21 +1,55 @@
 # PedalaRia
 
-Loja de bicicletas (Estarreja / Ria de Aveiro). Projeto de grupo CTESP — Rui Faria e Francisco Ferreira.
+Projeto final da unidade curricular de **Tecnologias Web**, integrado no CTESP de Desenvolvimento de Software.
 
-React + Vite, `react-router-dom` e `json-server` como base de dados.
+PedalaRia é uma loja online demonstrativa de bicicletas, acessórios, equipamento e oficina.
+
+**Equipa:** Rui Faria e Francisco Ferreira.
+
+**Tecnologias:** React 19, Vite, React Router e JSON Server.
 
 ## Como correr
 
 São precisos **dois terminais** na pasta do projeto:
 
 ```bash
-npm install          # só à primeira vez
+npm install
 
-npm run servidor     # terminal 1: json-server em http://localhost:3001
-npm run dev          # terminal 2: site em http://localhost:5173
+npm run servidor     # terminal 1: JSON Server em http://localhost:3001
+npm run dev          # terminal 2: aplicação React em http://localhost:5173
 ```
 
-Se o json-server estiver desligado, as páginas mostram "Não foi possível carregar os dados".
+Outros comandos:
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+Se o JSON Server estiver desligado, os dados e as operações que dependem da API ficam indisponíveis.
+
+## Funcionalidades
+
+### Bicicletas
+
+- Catálogo geral agrupado por categoria.
+- Páginas próprias para **Estrada**, **BTT** e **Gravel**.
+- Cada página apresenta apenas as bicicletas da respetiva categoria.
+- Página de detalhe com imagens, características, tamanhos, stock e carrinho.
+
+### Acessórios e equipamento
+
+- Catálogos organizados por tipo de acessório e equipamento.
+- Páginas de detalhe dos produtos.
+
+### Oficina
+
+- Página principal com apresentação da oficina.
+- Ligação direta para a consulta dos serviços.
+- Ligação direta para a página de marcações.
+- Serviços com descrição, duração e preço.
+- Formulário de marcação com serviço, data e horário.
 
 ## Estrutura
 
@@ -47,8 +81,28 @@ src/services/           pedidos ao json-server
 
 ## Oficina
 
+- `/oficina`: apresentação da oficina e acesso a serviços e marcações.
 - `/oficina/servicos`: grelha com os 9 serviços (coleção `servicos`).
 - `/oficina/marcacoes`: escolha do serviço, descrição opcional, data e horário (9h–12h e 14h–19h, de hora a hora). As marcações ficam em `marcacoes` e os horários ocupados aparecem desativados.
+
+## Rotas principais
+
+| Endereço | Conteúdo |
+|---|---|
+| `/` | Página inicial |
+| `/bicicletas` | Todas as bicicletas |
+| `/estrada` | Bicicletas de estrada |
+| `/btt` | Bicicletas de BTT |
+| `/gravel` | Bicicletas gravel |
+| `/bicicletas/:id` | Detalhe de uma bicicleta |
+| `/acessorios` | Catálogo de acessórios |
+| `/equipamento` | Catálogo de equipamento |
+| `/produto/:id` | Detalhe de um acessório/equipamento |
+| `/oficina` | Apresentação da oficina |
+| `/oficina/servicos` | Serviços disponíveis |
+| `/oficina/marcacoes` | Marcação de serviços |
+| `/contactos` | Contactos |
+| `/carrinho` | Carrinho de compras |
 
 ## Antes de fazer push
 

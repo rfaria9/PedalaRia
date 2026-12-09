@@ -14,6 +14,8 @@ import PaginaBicicleta from './components/PaginaBicicleta.jsx'
 import PaginaProduto from './components/PaginaProduto.jsx'
 
 import Bicicletas from './pages/Bicicletas.jsx'
+import PaginaCategoriaBicicletas from './components/PaginaCategoriaBicicletas.jsx'
+import Oficina from './pages/Oficina.jsx'
 import Acessorios from './pages/Acessorios.jsx'
 import Equipamento from './pages/Equipamento.jsx'
 import GpsContaKms from './pages/GpsContaKms.jsx'
@@ -42,6 +44,9 @@ createRoot(document.getElementById('root')).render(
 
           {/* Bicicletas: todas, e uma só */}
           <Route path="/bicicletas" element={<Bicicletas />} />
+          <Route path="/estrada" element={<PaginaCategoriaBicicletas categoria="estrada" />} />
+          <Route path="/btt" element={<PaginaCategoriaBicicletas categoria="btt" />} />
+          <Route path="/gravel" element={<PaginaCategoriaBicicletas categoria="gravel" />} />
           <Route path="/bicicletas/:id" element={<PaginaBicicleta />} />
 
           {/* Acessórios e equipamento: todos, por tipo, e um só */}
@@ -60,6 +65,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="/produto/:id" element={<PaginaProduto />} />
 
           {/* Oficina e contactos */}
+          <Route path="/oficina" element={<Oficina />} />
           <Route path="/oficina/servicos" element={<Servicos />} />
           <Route path="/oficina/marcacoes" element={<Marcacoes />} />
           <Route path="/contactos" element={<Contactos />} />

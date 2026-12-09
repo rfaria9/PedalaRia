@@ -34,6 +34,7 @@ const menu = [
   },
   {
     titulo: 'Oficina',
+    to: '/oficina',
     opcoes: [
       { nome: 'Serviços', to: '/oficina/servicos' },
       { nome: 'Marcações', to: '/oficina/marcacoes' },
@@ -108,7 +109,13 @@ function Navbar() {
                   <div className="mega">
                     {colunas.map((coluna) => (
                       <div key={coluna.categoria} className="mega__coluna">
-                        <p className="mega__titulo">{etiquetaCategoria(coluna.categoria)}</p>
+                        <Link
+                          className="mega__titulo"
+                          to={`/${coluna.categoria}`}
+                          onClick={fecharMenu}
+                        >
+                          {etiquetaCategoria(coluna.categoria)}
+                        </Link>
                         <ul>
                           {coluna.itens.map((bicicleta) => (
                             <li key={bicicleta.id}>

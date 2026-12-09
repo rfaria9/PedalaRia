@@ -15,12 +15,18 @@
 }
 
 .mega__titulo {
+  display: block;
   margin: 0 0 8px;
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--cor-destaque);
+}
+
+.mega__titulo:hover,
+.mega__titulo:focus-visible {
+  text-decoration: underline;
 }
 
 .mega ul a {
