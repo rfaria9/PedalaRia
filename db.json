@@ -545,15 +545,7 @@
       "stock": 1
     }
   ],
-  "clientes": [
-    {
-      "nome": "Rui Faria",
-      "email": "ruifaria9@ua.pt",
-      "password": "624a8a1608dd392a161db7f5188961590cfbd1ddbb9168bb6d39cae390d9afc2",
-      "criadoEm": "2026-12-06T11:40:30.671Z",
-      "id": 1
-    }
-  ],
+  "clientes": [],
   "servicos": [
     {
       "id": 1,
@@ -628,13 +620,7 @@
       "moeda": "EUR"
     }
   ],
-  "carrinhos": [
-    {
-      "id": 1,
-      "itens": [],
-      "atualizadoEm": "2026-12-07T18:14:51.645Z"
-    }
-  ],
+  "carrinhos": [],
   "encomendas": [],
   "marcacoes": []
 }
