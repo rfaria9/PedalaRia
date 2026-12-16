@@ -1,55 +1,44 @@
 # PedalaRia
 
-Projeto final da unidade curricular de **Tecnologias Web**, integrado no CTESP de Desenvolvimento de Software.
+Loja online demonstrativa de bicicletas, acessórios, equipamento e oficina, feita em React.
 
-PedalaRia é uma loja online demonstrativa de bicicletas, acessórios, equipamento e oficina.
+![Página inicial da PedalaRia](docs/img/01-inicio.jpg)
 
-**Equipa:** Rui Faria e Francisco Ferreira.
+## O que é, para quem e porquê
 
-**Tecnologias:** React 19, Vite, React Router e JSON Server.
+**O que é.** A PedalaRia é uma aplicação web de uma loja de ciclismo fictícia de Estarreja, no tema da Ria de Aveiro. Tem catálogo de produtos, conta de cliente, carrinho de compras e marcação de serviços na oficina.
 
-## Como correr
+**Para quem.** Para quem queira ver ou experimentar um exemplo completo de uma aplicação React com várias rotas e dados vindos de uma API. Os utilizadores finais da loja são clientes que querem consultar produtos, comprar e marcar serviços (ver o [manual do utilizador](docs/MANUAL-UTILIZADOR.md)).
 
-São precisos **dois terminais** na pasta do projeto:
+**Porquê.** É o projeto final da unidade curricular de **Tecnologias Web** do CTeSP em Desenvolvimento de Software. Serve para aplicar React, React Router, os hooks `useState` e `useEffect`, Context API, `localStorage` e acesso a dados através de uma API (JSON Server).
+
+## Estado do projeto
+
+Versão **1.0.0** (9 de dezembro de 2026): funcional e concluída para efeitos de avaliação. Não está pensada para produção: o pagamento é simulado e a segurança das contas é apenas escolar (ver [decisões técnicas](docs/DECISOES.md)). O histórico de alterações está no [CHANGELOG](CHANGELOG.md).
+
+## Como instalar e executar
+
+Precisa de [Node.js](https://nodejs.org) 20.19 ou superior (ou 22.12 ou superior) e de **dois terminais** na pasta do projeto.
 
 ```bash
+git clone https://github.com/rfaria9/PedalaRia.git
+cd PedalaRia
 npm install
-
-npm run servidor     # terminal 1: JSON Server em http://localhost:3001
-npm run dev          # terminal 2: aplicação React em http://localhost:5173
 ```
-
-Outros comandos:
 
 ```bash
-npm run build
-npm run preview
-npm run lint
+npm run servidor     # terminal 1: API (JSON Server) em http://localhost:3001
+npm run dev          # terminal 2: aplicação em http://localhost:5173
 ```
 
-Se o JSON Server estiver desligado, os dados e as operações que dependem da API ficam indisponíveis.
+Abra <http://localhost:5173> no browser. Instruções detalhadas, com a forma de confirmar que tudo funciona e a resolução de problemas, em [docs/INSTALACAO.md](docs/INSTALACAO.md).
 
-## Funcionalidades
+## Como usar
 
-### Bicicletas
+- **Comprar:** escolha uma bicicleta, acessório ou peça de equipamento, adicione ao carrinho e finalize a compra com a conta criada.
+- **Marcar um serviço:** em *Oficina*, escolha o serviço, o dia e um horário livre.
 
-- Catálogo geral agrupado por categoria.
-- Páginas próprias para **Estrada**, **BTT** e **Gravel**.
-- Cada página apresenta apenas as bicicletas da respetiva categoria.
-- Página de detalhe com imagens, características, tamanhos, stock e carrinho.
-
-### Acessórios e equipamento
-
-- Catálogos organizados por tipo de acessório e equipamento.
-- Páginas de detalhe dos produtos.
-
-### Oficina
-
-- Página principal com apresentação da oficina.
-- Ligação direta para a consulta dos serviços.
-- Ligação direta para a página de marcações.
-- Serviços com descrição, duração e preço.
-- Formulário de marcação com serviço, data e horário.
+O passo a passo, com capturas de ecrã, está em [docs/MANUAL-UTILIZADOR.md](docs/MANUAL-UTILIZADOR.md).
 
 ## Estrutura
 
@@ -61,49 +50,20 @@ src/main.jsx            rotas
 src/pages/              uma página por opção do menu (+ 404)
 src/components/         Navbar, ModalAuth, PaginaCatalogo, PaginaDetalhe, DetalheProduto...
 src/context/            login (AuthProvider, useAuth) e carrinho (CarrinhoProvider, useCarrinho)
-src/hooks/              useDados (carrega dados do json-server)
-src/services/           pedidos ao json-server
+src/hooks/              useDados (carrega dados do JSON Server)
+src/services/           pedidos ao JSON Server
+docs/                   instalação, manual do utilizador e decisões técnicas
 ```
 
-## Dados
+## Equipa e contactos
 
-- Cada produto tem `caracteristicas` (lista) e `stock`.
-- `stock` das bicicletas é um objeto por tamanho (`{ "M": 2, "L": 0 }`); nos restantes produtos é um número.
-- Os valores de stock são **dados de exemplo**.
-- A página do produto mostra logo se está Disponível / Últimas unidades (1 a 3) / Esgotado; nas bicicletas muda com o tamanho escolhido.
+- **Rui Faria** — [@rfaria9](https://github.com/rfaria9)
+- **Francisco Ferreira**
 
-## Carrinho e compra
+Para dúvidas, erros ou sugestões, abra uma [issue](https://github.com/rfaria9/PedalaRia/issues) no repositório.
 
-- Sem login, o carrinho fica no browser. Com login, fica guardado em `carrinhos` (id = id do cliente), por isso continua depois de sair e voltar a entrar.
-- Ao entrar, o carrinho do visitante junta-se ao da conta.
-- "Finalizar compra" pede só uma confirmação ("Confirmas o pagamento de X?"). O pagamento é simulado e não pede dados.
-- Ao confirmar, o stock é descontado e a compra fica em `encomendas`.
+## Licença
 
-## Oficina
+Este projeto usa a licença **MIT**, ver o ficheiro [LICENSE](LICENSE). Escolhemos a MIT por ser curta e permissiva: é um trabalho académico sem componente comercial, e esta licença permite que qualquer pessoa o use, estude e adapte, desde que mantenha o aviso de autoria.
 
-- `/oficina`: apresentação da oficina e acesso a serviços e marcações.
-- `/oficina/servicos`: grelha com os 9 serviços (coleção `servicos`).
-- `/oficina/marcacoes`: escolha do serviço, descrição opcional, data e horário (9h–12h e 14h–19h, de hora a hora). As marcações ficam em `marcacoes` e os horários ocupados aparecem desativados.
-
-## Rotas principais
-
-| Endereço | Conteúdo |
-|---|---|
-| `/` | Página inicial |
-| `/bicicletas` | Todas as bicicletas |
-| `/estrada` | Bicicletas de estrada |
-| `/btt` | Bicicletas de BTT |
-| `/gravel` | Bicicletas gravel |
-| `/bicicletas/:id` | Detalhe de uma bicicleta |
-| `/acessorios` | Catálogo de acessórios |
-| `/equipamento` | Catálogo de equipamento |
-| `/produto/:id` | Detalhe de um acessório/equipamento |
-| `/oficina` | Apresentação da oficina |
-| `/oficina/servicos` | Serviços disponíveis |
-| `/oficina/marcacoes` | Marcação de serviços |
-| `/contactos` | Contactos |
-| `/carrinho` | Carrinho de compras |
-
-## Antes de fazer push
-
-`clientes`, `carrinhos`, `encomendas` e `marcacoes` devem estar vazios (`[]`). Os registos feitos nos testes ficam gravados no `db.json`. Palavras-passe com hash SHA-256 — apenas para fins escolares.
+As imagens dos produtos e o logótipo são usados apenas para fins escolares e **não** estão cobertos pela licença MIT.
